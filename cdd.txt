@@ -1,0 +1,19 @@
+what is design pattern?
+
+what are clean coding technique?
+writing code is what
+readable
+simple
+easy to understand 
+easy to modify 
+
+key benefits of deign patterns 
+improve code reusability 
+makes software flexibility for future changes
+ensure clean and maintaining structure
+provide standard terminology among developers
+
+login screen-username & password
+controller-receive login request
+controller ask user db to validate 
+if correct-controller sends home feed view to user
